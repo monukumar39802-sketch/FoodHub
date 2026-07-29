@@ -1,0 +1,93 @@
+.carousel {
+  width: 90%;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.carousel__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #ff5200, #ff7a18);
+  color: white;
+  border-radius: 15px;
+  padding: 25px 30px;
+  margin-bottom: 25px;
+}
+
+.carousel__slider {
+  overflow: hidden;
+}
+
+.carousel__arrow {
+  border-radius: 50%;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  background: white;
+}
+
+.carousel__arrow:first-child {
+  margin-right: 10px;
+}
+
+.carousel__arrow img {
+  width: 12px;
+  height: 12px;
+}
+
+.carousel__slides {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.carousel__slides::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel__slide {
+  width: 22%;
+  flex: 0 0 auto;
+}
+
+.carousel__slide .card {
+  width: 90%;
+  height: 230px;
+}
+
+.carousel__slide .card img {
+  width: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .carousel {
+    width: 95%;
+  }
+
+  .carousel__container {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .carousel__slide {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel__slide {
+    width: 90%;
+  }
+}

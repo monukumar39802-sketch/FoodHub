@@ -1,0 +1,67 @@
+.restaurant-image{
+  width:300px;
+  height:180px;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+  margin:20px auto;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+.restaurant-page .restaurant-image{
+  width:300px !important;
+  height:180px !important;
+  object-fit:cover !important;
+}
+/* Restaurant Page */
+.restaurant-page{
+    max-width:900px;
+    margin:20px auto;
+    text-align:center;
+    padding:20px;
+}
+
+.small-image{
+    width:320px !important;
+    height:200px !important;
+    object-fit:cover;
+    border-radius:12px;
+    display:block;
+    margin:20px auto;
+}
+
+/* Home Cards */
+.home__card-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    width:260px !important;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.card-img{
+    width:100% !important;
+    height:170px !important;
+    object-fit:cover;
+}
+
+.card__details{
+    padding:12px;
+}
+
+.card-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.order-btn,
+.fav-btn{
+    flex:1;
+    padding:8px;
+}
